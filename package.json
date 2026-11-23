@@ -1,0 +1,61 @@
+{
+  "name": "plugin-helmswap",
+  "version": "0.1.0",
+  "description": "ElizaOS plugin for HelmSwap: quote and build unsigned swap transactions. The agent's own wallet signs and sends. The plugin never holds keys.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "keywords": ["elizaos", "elizaos-plugin", "plugin", "helmswap", "swap"],
+  "author": "Summit Private Credit LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gambrelcolby63/plugin-helmswap.git"
+  },
+  "homepage": "https://github.com/gambrelcolby63/plugin-helmswap#readme",
+  "bugs": {
+    "url": "https://github.com/gambrelcolby63/plugin-helmswap/issues"
+  },
+  "peerDependencies": {
+    "@elizaos/core": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@elizaos/core": "^1.7.2",
+    "@types/node": "^22.10.2",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "agentConfig": {
+    "pluginType": "elizaos:plugin:1.0.0",
+    "pluginParameters": {
+      "HELMSWAP_API_KEY": {
+        "type": "string",
+        "description": "Optional free API key for Solana transaction builds (https://helmswap.com/developers). Quotes work without it. Never a wallet private key.",
+        "required": false,
+        "sensitive": true
+      },
+      "HELMSWAP_BASE_URL": {
+        "type": "string",
+        "description": "Optional API origin (default https://helmswap.com)",
+        "required": false
+      }
+    }
+  }
+}
