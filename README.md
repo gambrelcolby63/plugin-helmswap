@@ -5,9 +5,10 @@ ElizaOS plugin for [HelmSwap](https://helmswap.com/developers). It quotes a swap
 ## Install
 
 ```bash
-# from the GitHub repo
-bun add github:gambrelcolby63/plugin-helmswap
+npm install plugin-helmswap
 ```
+
+Or from the GitHub repo: `bun add github:gambrelcolby63/plugin-helmswap`.
 
 Add the plugin to your character:
 

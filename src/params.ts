@@ -4,7 +4,7 @@ export const NATIVE_DECIMALS: Record<string, number> = {
   BNB: 18,
 };
 
-export const CHAIN_ALIASES: Record<string, string | number> = {
+export const CHAIN_ALIASES: Record<string, "solana" | number> = {
   solana: "solana",
   sol: "solana",
   base: 8453,
