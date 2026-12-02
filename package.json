@@ -1,7 +1,7 @@
 {
   "name": "plugin-helmswap",
-  "version": "0.1.0",
-  "description": "ElizaOS plugin for HelmSwap: quote and build unsigned swap transactions. The agent's own wallet signs and sends. The plugin never holds keys.",
+  "version": "0.2.0",
+  "description": "ElizaOS plugin for HelmSwap: live trending tokens, the 0–100 Helm Score, quotes and unsigned swap transactions. The agent's own wallet signs and sends. The plugin never holds keys.",
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",
@@ -15,13 +15,26 @@
       }
     }
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsup",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
   },
-  "keywords": ["elizaos", "elizaos-plugin", "plugin", "helmswap", "swap"],
+  "keywords": [
+    "elizaos",
+    "elizaos-plugin",
+    "plugin",
+    "helmswap",
+    "swap",
+    "trending-tokens",
+    "token-discovery",
+    "helm-score"
+  ],
   "author": "Summit Private Credit LLC",
   "license": "MIT",
   "repository": {
